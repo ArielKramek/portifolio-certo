@@ -1,0 +1,14 @@
+
+{
+  "name": "complementacao",
+  "version": "1.0.0",
+  "description": "Portfólio com Node.js, Express e EJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}
