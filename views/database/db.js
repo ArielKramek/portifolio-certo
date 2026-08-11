@@ -13,13 +13,13 @@ const db = {
         {
             nome: 'Curso Aluno - Front-end 100%',
             dataEmissao: '2026-06-06',
-            descricao: 'Descrição do curso',
+            descricao: 'curso altamente complexo sobre front end',
             duracao: 32
         },
         {
             nome: 'Curso Aluno - Back-end 100%',
             dataEmissao: '2026-04-06',
-            descricao: 'Descrição do curso',
+            descricao: 'curso altamente facil sobreback end',
             duracao: 48
         }
     ]
